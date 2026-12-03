@@ -17,6 +17,7 @@ public class RaceGame {
         //oufjydutsgfjf
         // TODO code application logic here
         //876785قفغبلانتل
+        System.out.println("hello");
     }
     
 }
