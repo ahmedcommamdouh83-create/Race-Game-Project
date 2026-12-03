@@ -4,3 +4,4 @@ dist/
 nbproject/private/
 nbbuild/
 *.class
+/RaceGame/nbproject/private/
