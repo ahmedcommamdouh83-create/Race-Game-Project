@@ -13,14 +13,14 @@ public class Checkpoint {
     private double X;
     private double Y;
     private double Width;
-    private double Heigth;
+    private double Height;
 
-    public Checkpoint(int index, double X, double Y, double Width, double Heigth) {
+    public Checkpoint(int index, double X, double Y, double Width, double Height) {
         this.index = index;
         this.X = X;
         this.Y = Y;
         this.Width = Width;
-        this.Heigth = Heigth;
+        this.Height = Height;
     }
 
     public int getIndex() {
@@ -39,18 +39,19 @@ public class Checkpoint {
         return Width;
     }
 
-    public double getHeigth() {
-        return Heigth;
+    public double getHeight() {
+        return Height;
     }
-    public boolean intersect(double VX,double VY,double VWidth,double VHeigth)
+    public boolean intersect(double VX,double VY,double VWidth,double VHeight)
     {
-        if(X<VX+VWidth && X+Width>VX && Y<VY+VWidth && Y+Width>VY)
+        if(X<VX+VWidth && X+Width>VX && Y<VY+VHeight && Y+Height>VY)
             return true;
         else
             return false;
-            
+    };
+    
             
           
-    }
-    
 }
+    
+
